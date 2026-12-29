@@ -46,9 +46,6 @@ A Python-based project focused on expense tracking and behavioral anomaly detect
 - Identifying unusual spending patterns.
 - Exploring data-driven behavioral analysis.
 
-### 2. Research Made Easy | Science Communication
-A YouTube initiative focused on making complex scientific concepts and research-related ideas accessible through storytelling and visual explanations.
-
 
 
 ---
